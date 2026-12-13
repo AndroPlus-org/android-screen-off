@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">画面オフ</string>
+    <string name="tile_label">画面オフ</string>
+    <string name="msg_shizuku_not_running">Shizukuが起動していません。Shizukuを起動してから再度お試しください</string>
+    <string name="msg_shizuku_unsupported">Shizukuのバージョンが古いため使用できません。Shizukuを更新してください</string>
+    <string name="msg_permission_denied">Shizukuの権限が許可されていません。Shizukuアプリの「認証されたアプリ」から許可してください</string>
+    <string name="msg_failed">画面オフに失敗しました: %1$s</string>
+</resources>
